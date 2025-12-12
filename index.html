@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to My Portfolio</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">My Skills</a></li>
+                <li><a href="#contact">Contact Me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr> <main>
+        
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="images/profile.jpg" alt="A profile photo of the developer" width="200">
+            
+            <p>
+                Hello! I am an aspiring web developer passionate about learning HTML, CSS, and JavaScript. 
+                I am currently in Week 1 of my coding bootcamp, focusing on structural markup.
+            </p>
+            <p>
+                My goal is to build user-friendly websites that solve real-world problems.
+            </p>
+        </section>
+
+        <hr>
+
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <p>Here are the technologies I am currently learning:</p>
+            
+            <ul>
+                <li><strong>HTML5:</strong> Structure, Semantic Tags, Forms</li>
+                <li><strong>VS Code:</strong> Environment Setup, Extensions</li>
+                <li><strong>Version Control:</strong> Git & GitHub Basics</li>
+                <li><strong>Communication:</strong> Documentation & Technical Writing</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>Have a question? Fill out the form below!</p>
+
+            <form action="/submit-form-placeholder" method="POST">
+                
+                <label for="name">Full Name:</label><br>
+                <input type="text" id="name" name="name" placeholder="John Doe" required><br><br>
+
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required><br><br>
+
+                <label for="message">Your Message:</label><br>
+                <textarea id="message" name="message" rows="5" cols="40" placeholder="Type your message here..."></textarea><br><br>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2024 My Portfolio. Built with Semantic HTML.</p>
+        <p>
+            <a href="https://github.com/" target="_blank">View my GitHub</a> | 
+            <a href="https://linkedin.com/" target="_blank">Connect on LinkedIn</a>
+        </p>
+    </footer>
+
+</body>
+</html>
